@@ -1,0 +1,10 @@
+^D:\BR01\AP4A\PROJETV2\BUILD\CMAKEFILES\1769D71FA0018FA604299AEB2BB52A2F\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/br01/ap4a/projetv2 -BD:/br01/ap4a/projetv2/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/br01/ap4a/projetv2/build/ControleAcces.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

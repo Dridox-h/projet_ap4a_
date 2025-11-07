@@ -1,0 +1,28 @@
+# Fichier de configuration
+# définitions des badges
+badge:PROF001
+badge:ETU001
+badge:ADM001
+badge:SEC001
+
+# Définition des lecteurs: TYPE;ID;EMPLACEMENT;NAME
+# TYPE = B (Batiment) or S (Salle)
+lecteur:B;1;Entrée principale;Bâtiment A
+lecteur:B;2;Entrée secondaire;Bâtiment B
+lecteur:S;3;1er étage;Salle 101
+lecteur:S;4;2e étage;Salle 201
+lecteur:S;5;RDC;Amphithéâtre
+
+# Rules: lecteur_id;badge_id
+rule:1;ETU001
+rule:5;ETU001
+rule:1;PROF001
+rule:2;PROF001
+rule:5;PROF001
+rule:1;ADM001
+rule:2;ADM001
+rule:1;SEC001
+rule:2;SEC001
+rule:3;SEC001
+rule:4;SEC001
+rule:5;SEC001

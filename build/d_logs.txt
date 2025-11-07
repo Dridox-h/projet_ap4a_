@@ -1,0 +1,5 @@
+2025-11-07 09:21:27 - Badge PROF001 -> Lecteur #1 : REFUSÉ
+2025-11-07 09:21:28 - Badge PROF001 -> Lecteur #3 : REFUSÉ
+2025-11-07 09:21:29 - Badge ADM001 -> Lecteur #1 : REFUSÉ
+2025-11-07 09:21:30 - Badge PROF001 -> Lecteur #3 : REFUSÉ
+2025-11-07 09:21:31 - Badge SEC001 -> Lecteur #3 : REFUSÉ
